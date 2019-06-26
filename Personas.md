@@ -3,9 +3,9 @@
 To identify the needs, we have four personas who use Skillpool application, let's introduce them and what are their feedbacks.
 
 ### Mellina Kiala
-
-<img src="https://github.com/nirili/skillpool/blob/master/resources/assets/img/persona01.jpg" width="240" class="centerme">
-
+<p align="center>
+<img src="https://github.com/nirili/skillpool/blob/master/resources/assets/img/persona01.jpg" width="240">
+</p>
 
 Mellina, 24 years old has joined a team of developers but she felt that her level in java was that of a beginner even though she has a year experience. She created a profile after subscribing on Skillpool, add some skills and rate them.
 Her manager, Robert check it and put her in relation with Harouna, an experienced Java Developer. 
@@ -53,8 +53,3 @@ It would be wise according to him that a junior has to get a mentor depending th
 __Feedbacks : Add another mentor to junior's profile, write/receive a message__
 
 ---
-
-img[src$="centerme"] {
-  display:block;
-  margin: 0 auto;
-}
