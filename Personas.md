@@ -29,5 +29,5 @@ __Feedbacks : Make profile on hold, write a commentary to specify which skill a 
 Harouna is a 30 years old experienced Java developer & has good experience in front, he enjoys mentoring junior and help them improve. He created his profile on Skillpool. Robert sends Harouna a mail because Mellina has just joined the team and wants him to teach her best practices and workflow.  
 It would be wise according to him that a junior has to get a mentor depending the project.  
 
-__Feedbacks : Add another mentor to junior's profile__
+__Feedbacks : Add another mentor to junior's profile, write/receive a message__
 
