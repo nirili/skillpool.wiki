@@ -3,7 +3,9 @@
 To identify the needs, we have four personas who use Skillpool application, let's introduce them and what are their feedbacks.
 
 ### Mellina Kiala
-<p align="center><img src="https://github.com/nirili/skillpool/blob/master/resources/assets/img/persona01.jpg" width="240"></p>
+
+<img src="https://github.com/nirili/skillpool/blob/master/resources/assets/img/persona01.jpg" width="240">
+
 
 Mellina, 24 years old has joined a team of developers but she felt that her level in java was that of a beginner even though she has a year experience. She created a profile after subscribing on Skillpool, add some skills and rate them.
 Her manager, Robert check it and put her in relation with Harouna, an experienced Java Developer. 
