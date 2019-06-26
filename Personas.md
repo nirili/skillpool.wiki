@@ -7,8 +7,8 @@ Mellina, 24 years old has joined a team of developers but she felt that her leve
 Her manager, Robert check it and put her in relation with Harouna, an experienced Java Developer. 
 She notices that she cannot check if a lead developer is available or not on the application and the side effect is spend all her time trying to contact each person.
 
-_Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
-            Possibility to see if a lead developer is available or not._
+__Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
+            Possibility to see if a lead developer is available or not.__
 
 
 ### Rianne Dauguste
