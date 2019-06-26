@@ -18,13 +18,14 @@ The only problem she found was to practice JavaScript basics with Harouna but sh
 Feedbacks : Login, update a skill
 
 
-### Robert Klitschko
-Robert, 48 years old, is the manager of the 3 developers Personas. He Skillpool to check how all the developers in his IT unit improve according the project they work on. 
-He finds Skillpool great because he can manage a team and have a good balance between experienced and junior developers.  
-Robert faces one big problem, he deleted a lead developer's profile who had to leave for a year. He came back but has to create a new profile. He wonders If he can keep the profiles and just make them put on hold.
+### _Robert Klitschko_
+Robert, 48 years old, is the manager of the 3 developers Personas. He Skillpool to check how all the developers in his IT unit improve according the project they work on. He finds Skillpool great because he can manage a team and have a good balance between experienced and junior developers.  
+The real problem he had was to delete a lead developer's profile who had to leave for a year. He came back but has to create a new profile and so, waste time. He wonders If he can keep the profiles and just make them put on hold.
 
 Feedbacks : Make profile on hold, write a commentary to specify which skill to learn to the lead developers. 
  
+
+### Harouna Zhu Sun
 
 
 
