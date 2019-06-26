@@ -15,4 +15,4 @@ Skillpool can provide visually to check what the user lacks or not and associate
 ### Summary
 1. Benchmarks
 2. Personas
-3. User Stories
+3. Please check the User Stories in Issues 
