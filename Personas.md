@@ -9,6 +9,7 @@ She notices that she cannot check if a lead developer is available or not on the
 
 __Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
             Possibility to see if a lead developer is available or not.__
+
 ---
 
 ### Rianne Dauguste
@@ -16,6 +17,7 @@ Rianne is a 27 years old passionate frontend developer, she really likes webdesi
 The only problem she found was to practice JavaScript basics with Harouna but she considered she already know the fundamentals. The manager has to specify what skill to learn in priority to the lead developer.
 
 __Feedbacks : update profile, update a skill__
+
 ---
 
 ### Robert Klitschko
@@ -23,6 +25,7 @@ Robert, 48 years old, is the manager of the 3 developers Personas. He Skillpool 
 The real problem he had was to delete a lead developer's profile who had to leave for a year. He came back but has to create a new profile and so, waste time. He wonders If he can keep the profiles and just make them put on hold.
 
 __Feedbacks : Make profile on hold, write a commentary to specify which skill a junior has to learn to the lead developers.__ 
+
 ---
 
 ### Harouna Zhu Sun
@@ -30,4 +33,5 @@ Harouna is a 30 years old experienced Java developer & has good experience in fr
 It would be wise according to him that a junior has to get a mentor depending the project.  
 
 __Feedbacks : Add another mentor to junior's profile, write/receive a message__
+
 ---
