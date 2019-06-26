@@ -1,6 +1,6 @@
 # Personas
 
-To identify the needs, we have four personas who use Skillpool application, let's introduce them to you ans what are their feedbacks.
+To identify the needs, we have four personas who use Skillpool application, let's introduce them and what are their feedbacks.
 
 ### Mellina Kiala
 Mellina, 24 years old has joined a team of developers but she felt that her level in java was that of a beginner even though she has a year experience. She created a profile after subscribing on Skillpool, add some skills and rate them.
