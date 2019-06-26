@@ -10,7 +10,8 @@ She notices that she cannot check if a lead developer is available or not on the
 __Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
             Possibility to see if a lead developer is available or not.__
 
-***
+---
+___
 
 ### Rianne Dauguste
 Rianne is a 27 years old passionate frontend developer, she really likes webdesign & UI, she joined Robert’s unit 2 years ago. She had many experiences in various frontend frameworks like Angular & Vue.js and now, her goal is to learn and master react.js. 
