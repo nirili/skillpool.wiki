@@ -15,7 +15,7 @@ __Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
 Rianne is a 27 years old passionate frontend developer, she really likes webdesign & UI, she joined Robert’s unit 2 years ago. She had many experiences in various frontend frameworks like Angular & Vue.js and now, her goal is to learn and master react.js. 
 The only problem she found was to practice JavaScript basics with Harouna but she considered she already know the fundamentals. The manager has to specify what skill to learn in priority to the lead developer.
 
-__Feedbacks : Login, update profile, update a skill__
+__Feedbacks : update profile, update a skill__
 
 
 ### Robert Klitschko
