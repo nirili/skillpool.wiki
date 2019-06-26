@@ -21,7 +21,7 @@ __link : https://www.wiserskills.com/__
 A user friendly application, made for IT unit and has for main purpose the growth of their developers. 
 Mentoring junior developers and make them improve and assimilate coding best practices. 
 
-__Performance__ : real time data display 
-__Ergonomics__ :  responsive application
-__User Experience__ : simple & accessible interface 
-__Functionnalities__ : basic but efficient
+1. __Performance__ : real time data display 
+2. __Ergonomics__ :  responsive application
+3. __User Experience__ : simple & accessible interface 
+4. __Functionnalities__ : basic but efficient
