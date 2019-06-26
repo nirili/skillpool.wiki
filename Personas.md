@@ -11,7 +11,7 @@ __Feedbacks : Sign up, create a profile, add a skill to the profile & rate it
             Possibility to see if a lead developer is available or not.__
 
 ---
-___
+
 
 ### Rianne Dauguste
 Rianne is a 27 years old passionate frontend developer, she really likes webdesign & UI, she joined Robert’s unit 2 years ago. She had many experiences in various frontend frameworks like Angular & Vue.js and now, her goal is to learn and master react.js. 
@@ -20,6 +20,7 @@ The only problem she found was to practice JavaScript basics with Harouna but sh
 __Feedbacks : update profile, update a skill__
 
 ---
+
 
 ### Robert Klitschko
 Robert, 48 years old, is the manager of the 3 developers Personas. He Skillpool to check how all the developers in his IT unit improve according the project they work on. He finds Skillpool great because he can manage a team and have a good balance between experienced and junior developers.  
