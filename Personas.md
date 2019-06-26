@@ -2,7 +2,7 @@
 
 To identify the needs, we have four personas who use Skillpool application, let's introduce them and what are their feedbacks.
 
-                                           ### Mellina Kiala
+###                                         Mellina Kiala
 
 <p align="center">
   <img src="https://github.com/nirili/skillpool/blob/master/resources/assets/img/persona01.jpg" width="240">
