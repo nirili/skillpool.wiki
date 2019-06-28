@@ -1,6 +1,6 @@
 # Benchmarks
 
-To develop Skillpool, it's essential to do a benchmark and analyze what are their pros and cons.
+To develop __Skillpool__, it's essential to do a benchmark and analyze what are their pros and cons.
 Let's have a look on 2 applications : __Mapskiller__ & __Wiserskills__ ( both aren't free ) 
 
 ![Mapskiller first benchmark](https://github.com/nirili/skillpool/blob/master/resources/benchmark/skillpool-benchmarks-mapskiller.png)
