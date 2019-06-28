@@ -8,8 +8,7 @@ Let's have a look on 2 applications : __Mapskiller__ & __Wiserskills__ ( both ar
 ![Wiserskills second benchmark](https://github.com/nirili/skillpool/blob/master/resources/benchmark/skillpool-benchmarks-wiserskills.png)
 
 ### What Skillpool will offer
-A user friendly application, made for IT unit and has for main purpose the growth of their developers. 
-Mentoring junior developers and make them improve and assimilate coding best practices. 
+A user friendly application, made for IT unit and has for main purpose the growth of their developers and having a good overview of their skills graphically. Mentoring junior developers and make them improve and assimilate coding best practices. 
 
 1. __Performance__ : real time data display 
 2. __Ergonomics__ :  responsive application & modern UI
