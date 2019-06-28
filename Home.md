@@ -2,7 +2,7 @@
 
 ### About Skillpool application
 
-Skillpool is an application which allows an user to rate his own web development skills. 
+Skillpool is a web application which allows an user to rate his own web development skills. 
 That way, a manager can check the profile and put in relation the user with an experienced developer.
 The purpose of Skillpool is to apply mentorship and make junior developers improve and be independent.
 
