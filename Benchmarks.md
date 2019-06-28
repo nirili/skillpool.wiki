@@ -14,6 +14,6 @@ A user friendly application, made for IT unit and has for main purpose the growt
 Mentoring junior developers and make them improve and assimilate coding best practices. 
 
 1. __Performance__ : real time data display 
-2. __Ergonomics__ :  responsive application
+2. __Ergonomics__ :  responsive application & modern UI
 3. __User Experience__ : simple & accessible interface 
-4. __Functionnalities__ : basic but efficient
+4. __Features__ : basic but efficient
