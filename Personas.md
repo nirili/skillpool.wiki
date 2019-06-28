@@ -4,7 +4,7 @@ To identify the needs, we have four personas who use Skillpool application, let'
 
 ![Mellina first persona](https://github.com/nirili/skillpool/blob/master/resources/personas/skillpool-persona-mellina.png)
 
-* __Goal__ : Become an autonomous developer__
+* __Goal : Become an autonomous developer__
 * __Feedbacks : Sign up, create a profile, add a skill to the profile & rate it__
 * __Frustrations : Cannot see if a lead developer is available or not.__
 
@@ -12,7 +12,7 @@ To identify the needs, we have four personas who use Skillpool application, let'
 
 ![Rianne second persona](https://github.com/nirili/skillpool/blob/master/resources/personas/skillpool-persona-rianne.png)
 
-* __Goal__ : Become a fullstack developer__
+* __Goal : Become a fullstack developer__
 * __Feedbacks : update profile, update a skill__
 
 ---
