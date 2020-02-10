@@ -8,7 +8,7 @@ The purpose of Skillpool is to apply mentorship and make junior developers impro
 
 ### How did the idea of ​​developing Skillpool come ? 
 
-I'm a trainee in a bank office and an application like that doesn't exist in my service.
+I'm a trainee in a bank office and this kind of application doesn't exist in my service.
 Before, there were many interviews and sometimes, people who applied tend to overestimate or underestimate their skills.
 Skillpool can provide visually to check what the user lacks or not and associate him with a more experienced person.
 
